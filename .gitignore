@@ -1,0 +1,15 @@
+/Client/dist
+/Client/node_modules
+/Client/test-results
+
+/Server/bin/
+/Server/obj/
+/Server/*.db
+/Server/*.mdf
+/Server/.vscode/
+/Server/.git/
+/Server/.env
+/Server/.DS_Store
+
+/Server.Tests/bin/
+/Server.Tests/obj/
